@@ -46,7 +46,7 @@ We use [**3 channel relay**](https://www.aliexpress.com/item/32815914632.html) b
 
 
 
-_**Note**_: Full Hardware working of the project can be found [Here](https://gitlab.iotiot.in/shunya/products-on-shunya/smart-security-barrier/issues/7). 
+_**Note**_: Full Hardware working of the project can be found [Here](https://github.com/xavierallem/Smart-Barrier/issues/1#issue-775577096). 
 
 
 **IMPORTANT**: Connect I/O pins **7**,**8** and **9** of `Raspi` to `CH1`, `CH2`, and `CH3` of 3 channel relay module
